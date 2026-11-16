@@ -9,6 +9,7 @@ on:
       darkly: { type: boolean, default: true }
       betterbird-bin: { type: boolean, default: true }
       wechat-bin: { type: boolean, default: true }
+      codex-desktop-linux: { type: boolean, default: true }
       yay-bin: { type: boolean, default: true }
       zed-preview-bin: { type: boolean, default: true }
       zen-browser-bin: { type: boolean, default: true }
