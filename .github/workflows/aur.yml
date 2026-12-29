@@ -6,18 +6,18 @@ on:
       - main
   workflow_dispatch:
     inputs:
-      darkly: { type: boolean, default: true }
-      betterbird-bin: { type: boolean, default: true }
-      wechat-bin: { type: boolean, default: true }
-      zen-browser-bin: { type: boolean, default: true }
-      zoom: { type: boolean, default: true }
-      zotero-bin: { type: boolean, default: true }
-      qt6ct-kde: { type: boolean, default: true }
-      mozc-ut: { type: boolean, default: true, description: mozc-ut fcitx5-mozc-ut }
-      opentabletdriver: { type: boolean, default: true }
-      claude-desktop: { type: boolean, default: true }
-      paru: { type: boolean, default: true }
-      freedownloadmanager: { type: boolean, default: true }
+      darkly: { type: boolean, default: false }
+      betterbird-bin: { type: boolean, default: false }
+      wechat-bin: { type: boolean, default: false }
+      zen-browser-bin: { type: boolean, default: false }
+      zoom: { type: boolean, default: false }
+      zotero-bin: { type: boolean, default: false }
+      qt6ct-kde: { type: boolean, default: false }
+      mozc-ut: { type: boolean, default: false, description: mozc-ut fcitx5-mozc-ut }
+      opentabletdriver: { type: boolean, default: false }
+      claude-desktop: { type: boolean, default: false }
+      paru: { type: boolean, default: false }
+      freedownloadmanager: { type: boolean, default: false }
 
 jobs:
   build:
