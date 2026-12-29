@@ -1,9 +1,9 @@
 name: Build AUR Packages
 
 on:
-  push:
-    branches:
-      - main
+  # push:
+  #   branches:
+  #     - main
   workflow_dispatch:
     inputs:
       darkly: { type: boolean, default: false }
@@ -40,6 +40,7 @@ jobs:
           INPUTS: ${{ toJSON(inputs) }}
         run: |
           PACKAGES=$(yq '.on.workflow_dispatch.inputs | to_entries | .[] | select(env(INPUTS)[.key] != false) | .value.description // .key' .github/workflows/aur.yml)
+          echo $PACKAGES
           sudo -u u bash -c "./makepkg.sh `tac <<< $PACKAGES | xargs`"
 
       - run: |
